@@ -1,29 +1,38 @@
 # Jose Aridane Hernandez Baez
 
-**Backend Engineer & Architect** based in the Canary Islands, Spain (Remote).  
-Over 4 years of experience designing, building, and maintaining web applications, internal platforms, and backend services across different domains.
+**Backend Engineer & Architect** · Las Palmas de Gran Canaria, Spain (Remote)
+
+Backend-focused engineer with 5 years of experience designing, building, and operating web platforms, distributed services, and data-heavy applications. My work spans from API architecture and relational/geospatial databases to cloud infrastructure, messaging systems, and applied AI/RAG pipelines.
 
 ---
 
-### What I Work On
-- **Backend & API Architecture:** Designing maintainable REST APIs, database schemas, and service layers with a focus on type safety and clean separation of concerns.
-- **Geospatial & Data-Heavy Systems:** Building resource-management platforms integrating spatial data, mapping, and relational databases.
-- **Business & Operations Software:** Developing multi-tenant CRMs, inventory/stock management tools, and SSR web applications.
-- **Full-Stack Delivery:** Implementing end-to-end features across web and mobile clients, including automated testing and component documentation.
+### Core Engineering Areas
+
+- **Backend & System Architecture:** Designing modular REST APIs, service layers, and multi-tenant backends in TypeScript/Node.js and Python, with emphasis on type safety, validation, and maintainable domain boundaries.
+- **Databases & Geospatial Systems:** Schema design, query optimization, and spatial data processing using PostgreSQL, PostGIS, and OpenLayers for resource-management and mapping platforms.
+- **Cloud, Containers & CI/CD:** Containerizing services with Docker and Kubernetes, managing infrastructure with Terraform, and automating build/deployment pipelines across Azure and Google Cloud.
+- **Messaging & Third-Party Integrations:** Implementing asynchronous workflows and event-driven communication with Azure Service Bus and RabbitMQ, alongside transactional/messaging integrations (WhatsApp Business Cloud API, Mailjet, Mailtrap) and identity management (Auth0, Firebase).
+- **Applied AI & RAG Systems:** Building Retrieval-Augmented Generation (RAG) pipelines—document ingestion, chunking, vector embeddings, hybrid search (`pgvector`), structured outputs, and retrieval evaluation—using OpenAI APIs and local models via Ollama.
+- **Full-Stack & Operations Delivery:** Supporting end-to-end product delivery across web and mobile clients (Nuxt/Vue, React, React Native), SSR applications, and automated testing.
 
 ---
 
 ### Technical Stack
 
-- **Languages:** TypeScript, JavaScript, Python, PHP, SQL
-- **Backend & Frameworks:** Node.js, Fastify, TypeORM, Flask, Odoo, CakePHP
-- **Databases & Geospatial:** PostgreSQL, PostGIS, OpenLayers
-- **Frontend & Mobile:** Nuxt (Vue), React, React Native, Redux, Tailwind CSS, styled-components
-- **Auth & Cloud Services:** Auth0, Firebase
-- **Testing & Quality:** Jest, Mocha
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Python, PHP, SQL, Bash |
+| **Backend & Frameworks** | Node.js, Fastify, TypeORM, Flask, Odoo, CakePHP |
+| **Databases & Vector/GIS** | PostgreSQL, PostGIS, `pgvector`, OpenLayers |
+| **AI & RAG** | OpenAI API, Ollama, RAG Pipelines (Ingestion, Embeddings, Hybrid Search, Evals), Zod |
+| **Cloud, DevOps & IaC** | Azure, Google Cloud (GCP), Docker, Kubernetes, Terraform, CI/CD Pipelines, Git |
+| **Messaging & Integrations** | Azure Service Bus, RabbitMQ, WhatsApp Business Cloud API, Mailjet, Mailtrap |
+| **Auth & BaaS** | Auth0, Firebase |
+| **Frontend & Mobile** | Nuxt (Vue), React, React Native, Redux, Tailwind CSS, styled-components |
+| **Testing & Quality** | Jest, Mocha, Vitest |
 
 ---
 
-### Links
+### Contact
 - **LinkedIn:** [Jose Aridane Hernandez Baez](https://www.linkedin.com/in/jose-aridane-hernandez-baez/)
-- **Location:** Las Palmas de Gran Canaria, Spain (Open to remote backend roles)
+- **Location:** Canary Islands, Spain · Open to remote backend & architecture roles
