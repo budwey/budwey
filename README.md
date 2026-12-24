@@ -12,7 +12,7 @@ Backend-focused engineer with 5 years of experience designing, building, and ope
 - **Databases & Geospatial Systems:** Schema design, query optimization, and spatial data processing using PostgreSQL, PostGIS, and OpenLayers for resource-management and mapping platforms.
 - **Cloud, Containers & CI/CD:** Containerizing services with Docker and Kubernetes, managing infrastructure with Terraform, and automating build/deployment pipelines across Azure and Google Cloud.
 - **Messaging & Third-Party Integrations:** Implementing asynchronous workflows and event-driven communication with Azure Service Bus and RabbitMQ, alongside transactional/messaging integrations (WhatsApp Business Cloud API, Mailjet, Mailtrap) and identity management (Auth0, Firebase).
-- **Applied AI & RAG Systems:** Building Retrieval-Augmented Generation (RAG) pipelines—document ingestion, chunking, vector embeddings, hybrid search (`pgvector`), structured outputs, and retrieval evaluation—using OpenAI APIs and local models via Ollama.
+- **Applied AI & RAG Systems:** Building Retrieval-Augmented Generation (RAG) pipelines—document ingestion, chunking, vector embeddings, hybrid search (`pgvector`), structured outputs, and retrieval evaluation—using Vercel AI SDK, OpenAI APIs, and local models via Ollama.
 - **Full-Stack & Operations Delivery:** Supporting end-to-end product delivery across web and mobile clients (Nuxt/Vue, React, React Native), SSR applications, and automated testing.
 
 ---
