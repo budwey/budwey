@@ -1,6 +1,6 @@
 # Jose Aridane Hernandez Baez
 
-**Backend Engineer & Architect** · Las Palmas de Gran Canaria, Spain (Remote)
+**Backend Engineer & Software Architect · AI-Oriented Systems & DevOps** · Las Palmas de Gran Canaria, Spain (Remote)
 
 Backend-focused engineer with 5 years of experience designing, building, and operating web platforms, distributed services, and data-heavy applications. My work spans from API architecture and relational/geospatial databases to cloud infrastructure, messaging systems, and applied AI/RAG pipelines.
 
