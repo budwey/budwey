@@ -24,7 +24,7 @@ Backend-focused engineer with 5 years of experience designing, building, and ope
 | **Languages** | TypeScript, JavaScript, Python, PHP, SQL, Bash |
 | **Backend & Frameworks** | Node.js, NestJS, Fastify, TypeORM, FastAPI, Flask, Odoo, Laravel, CakePHP |
 | **Databases & Vector/GIS** | PostgreSQL, PostGIS, `pgvector`, MongoDB, OpenLayers |
-| **AI & RAG** | OpenAI API, Ollama, RAG Pipelines (Ingestion, Embeddings, Hybrid Search, Evals), Zod |
+| **AI & RAG** | Vercel AI SDK, OpenAI API, Ollama, RAG Pipelines (Ingestion, Embeddings, Hybrid Search, Evals), Zod |
 | **Cloud, DevOps & IaC** | Azure, Google Cloud (GCP), Docker, Kubernetes, Terraform, CI/CD Pipelines, Git |
 | **Messaging & Integrations** | Azure Service Bus, RabbitMQ, WhatsApp Business Cloud API, Mailjet, Mailtrap |
 | **Auth & BaaS** | Auth0, Firebase |
